@@ -8,3 +8,14 @@ This project is part of the material for the book
    David J. Barnes and Michael Kölling
 
 It is discussed in chapter 3.
+
+Question 43. 
+Yes.
+
+
+Question 45. 
+(note.getNoteName()); external
+playTrack(sequence); internal
+
+
+                      
